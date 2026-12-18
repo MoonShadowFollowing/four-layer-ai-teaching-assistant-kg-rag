@@ -1,0 +1,44 @@
+{
+  "BFS": {
+    "accuracy": 0.25,
+    "expanded": 7.5,
+    "steps_success_only": 2.0,
+    "redundancy": 0.0,
+    "ms": 0.023774977307766676
+  },
+  "A*_manual": {
+    "accuracy": 1.0,
+    "expanded": 5.1875,
+    "steps_success_only": 3.125,
+    "redundancy": 0.0,
+    "ms": 0.055112410336732864
+  },
+  "A*_GA": {
+    "accuracy": 1.0,
+    "expanded": 4.1875,
+    "steps_success_only": 3.125,
+    "redundancy": 0.0,
+    "ms": 0.04208117024973035
+  },
+  "A*_GA_ML": {
+    "accuracy": 1.0,
+    "expanded": 4.625,
+    "steps_success_only": 3.125,
+    "redundancy": 0.0,
+    "ms": 0.0746437581256032
+  },
+  "Hybrid": {
+    "accuracy": 1.0,
+    "expanded": 4.625,
+    "steps_success_only": 3.125,
+    "redundancy": 0.0,
+    "ms": 0.035375007428228855
+  },
+  "MCTS": {
+    "accuracy": 0.1875,
+    "expanded": 7.5625,
+    "steps_success_only": 2.0,
+    "redundancy": 0.0078125,
+    "ms": 0.14568737242370844
+  }
+}

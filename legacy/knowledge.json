@@ -1,0 +1,14 @@
+{
+  "units": [
+    {"id":"nlp","name":"自然语言处理基础","difficulty":1,"prerequisites":[]},
+    {"id":"attention","name":"注意力机制","difficulty":2,"prerequisites":["nlp"]},
+    {"id":"transformer","name":"Transformer","difficulty":3,"prerequisites":["attention"]},
+    {"id":"pretrain","name":"预训练模型","difficulty":3,"prerequisites":["transformer"]},
+    {"id":"llm","name":"大语言模型","difficulty":4,"prerequisites":["pretrain"]},
+    {"id":"build","name":"模型搭建","difficulty":3,"prerequisites":["transformer"]},
+    {"id":"training","name":"模型训练流程","difficulty":4,"prerequisites":["build","pretrain"]},
+    {"id":"rag","name":"检索增强生成 RAG","difficulty":4,"prerequisites":["llm"]},
+    {"id":"agent","name":"大模型智能体 Agent","difficulty":5,"prerequisites":["llm","rag"]},
+    {"id":"rl","name":"强化学习","difficulty":5,"prerequisites":["llm"]}
+  ]
+}

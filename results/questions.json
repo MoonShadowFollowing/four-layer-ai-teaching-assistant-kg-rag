@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "course-0",
+    "start": "nlp",
+    "relations": [
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "自然语言处理基础 沿 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-1",
+    "start": "nlp",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "自然语言处理基础 沿 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build",
+      "pretrain"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-2",
+    "start": "nlp",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "自然语言处理基础 沿 后续课程 → 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm",
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-3",
+    "start": "attention",
+    "relations": [
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "注意力机制 沿 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build",
+      "pretrain"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-4",
+    "start": "attention",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "注意力机制 沿 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm",
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-5",
+    "start": "attention",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "注意力机制 沿 后续课程 → 后续课程 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build",
+      "pretrain"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-6",
+    "start": "attention",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "注意力机制 沿 后续课程 → 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag",
+      "rl"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-7",
+    "start": "transformer",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "Transformer 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "nlp"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-8",
+    "start": "transformer",
+    "relations": [
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "Transformer 沿 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm",
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-9",
+    "start": "transformer",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "Transformer 沿 后续课程 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build",
+      "pretrain"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-10",
+    "start": "transformer",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "Transformer 沿 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag",
+      "rl"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-11",
+    "start": "transformer",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "Transformer 沿 后续课程 → 后续课程 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-12",
+    "start": "transformer",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "Transformer 沿 后续课程 → 后续课程 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "rag"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-13",
+    "start": "transformer",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "Transformer 沿 后续课程 → 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-14",
+    "start": "pretrain",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "预训练模型 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-15",
+    "start": "pretrain",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "预训练模型 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-16",
+    "start": "pretrain",
+    "relations": [
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "预训练模型 沿 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-17",
+    "start": "pretrain",
+    "relations": [
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "预训练模型 沿 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag",
+      "rl"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-18",
+    "start": "pretrain",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "预训练模型 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "nlp"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-19",
+    "start": "pretrain",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "预训练模型 沿 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-20",
+    "start": "pretrain",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "预训练模型 沿 后续课程 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-21",
+    "start": "pretrain",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "预训练模型 沿 后续课程 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "rag"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-22",
+    "start": "pretrain",
+    "relations": [
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "预训练模型 沿 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-23",
+    "start": "pretrain",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "预训练模型 沿 后续课程 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-24",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "大语言模型 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-25",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "大语言模型 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-26",
+    "start": "llm",
+    "relations": [
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "大语言模型 沿 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "rag"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-27",
+    "start": "llm",
+    "relations": [
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "大语言模型 沿 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-28",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "大语言模型 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-29",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "大语言模型 沿 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-30",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "大语言模型 沿 前置知识 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-31",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "大语言模型 沿 前置知识 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "nlp"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-32",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "大语言模型 沿 前置知识 → 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-33",
+    "start": "llm",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "大语言模型 沿 前置知识 → 后续课程 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-34",
+    "start": "build",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "模型搭建 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-35",
+    "start": "build",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "模型搭建 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "pretrain"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-36",
+    "start": "build",
+    "relations": [
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "模型搭建 沿 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "pretrain"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-37",
+    "start": "build",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "模型搭建 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "nlp"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-38",
+    "start": "build",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "模型搭建 沿 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm",
+      "training"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-39",
+    "start": "build",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "模型搭建 沿 后续课程 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-40",
+    "start": "build",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "模型搭建 沿 后续课程 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-41",
+    "start": "build",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "模型搭建 沿 前置知识 → 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag",
+      "rl"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-42",
+    "start": "build",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "模型搭建 沿 后续课程 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-43",
+    "start": "build",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "模型搭建 沿 后续课程 → 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag",
+      "rl"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "course-44",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "模型训练流程 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-45",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "模型训练流程 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-46",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "模型训练流程 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-47",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "模型训练流程 沿 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build",
+      "pretrain"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-48",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "模型训练流程 沿 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag",
+      "rl"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-49",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "模型训练流程 沿 前置知识 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "nlp"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-50",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "模型训练流程 沿 前置知识 → 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "llm"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-51",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "模型训练流程 沿 前置知识 → 后续课程 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "rag"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-52",
+    "start": "training",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "模型训练流程 沿 前置知识 → 后续课程 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-53",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "检索增强生成 RAG 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "pretrain"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-54",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "检索增强生成 RAG 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rl"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-55",
+    "start": "rag",
+    "relations": [
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "检索增强生成 RAG 沿 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "llm"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-56",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "检索增强生成 RAG 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-57",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "检索增强生成 RAG 沿 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "training"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-58",
+    "start": "rag",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "检索增强生成 RAG 沿 后续课程 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "pretrain"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-59",
+    "start": "rag",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "检索增强生成 RAG 沿 后续课程 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "rl"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-60",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "检索增强生成 RAG 沿 前置知识 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-61",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "检索增强生成 RAG 沿 前置知识 → 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-62",
+    "start": "rag",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "检索增强生成 RAG 沿 前置知识 → 前置知识 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-63",
+    "start": "rag",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "检索增强生成 RAG 沿 后续课程 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-64",
+    "start": "rag",
+    "relations": [
+      "后续课程",
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "检索增强生成 RAG 沿 后续课程 → 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "training"
+    ],
+    "split": "validation"
+  },
+  {
+    "id": "course-65",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "llm",
+      "pretrain"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-66",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "大模型智能体 Agent 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "rag",
+      "rl"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-67",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "pretrain",
+      "transformer"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-68",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "rl",
+      "training"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-69",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention",
+      "transformer"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-70",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build",
+      "training"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-71",
+    "start": "agent",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-72",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 2,
+    "text": "强化学习 沿 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "pretrain"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-73",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 2,
+    "text": "强化学习 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent",
+      "rag"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-74",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "强化学习 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "transformer"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-75",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "强化学习 沿 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "training"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-76",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 3,
+    "text": "强化学习 沿 前置知识 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "rag"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-77",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "后续课程",
+      "后续课程"
+    ],
+    "hops": 3,
+    "text": "强化学习 沿 前置知识 → 后续课程 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "agent"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-78",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "强化学习 沿 前置知识 → 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "attention"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-79",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "前置知识",
+      "后续课程"
+    ],
+    "hops": 4,
+    "text": "强化学习 沿 前置知识 → 前置知识 → 前置知识 → 后续课程 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "course-80",
+    "start": "rl",
+    "relations": [
+      "前置知识",
+      "前置知识",
+      "后续课程",
+      "前置知识"
+    ],
+    "hops": 4,
+    "text": "强化学习 沿 前置知识 → 前置知识 → 后续课程 → 前置知识 可以到达哪个知识点？",
+    "answers": [
+      "build"
+    ],
+    "split": "test"
+  }
+]

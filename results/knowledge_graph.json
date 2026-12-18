@@ -1,0 +1,247 @@
+{
+  "entities": [
+    {
+      "id": "nlp",
+      "name": "自然语言处理基础",
+      "difficulty": 1,
+      "prerequisites": []
+    },
+    {
+      "id": "attention",
+      "name": "注意力机制",
+      "difficulty": 2,
+      "prerequisites": [
+        "nlp"
+      ]
+    },
+    {
+      "id": "transformer",
+      "name": "Transformer",
+      "difficulty": 3,
+      "prerequisites": [
+        "attention"
+      ]
+    },
+    {
+      "id": "pretrain",
+      "name": "预训练模型",
+      "difficulty": 3,
+      "prerequisites": [
+        "transformer"
+      ]
+    },
+    {
+      "id": "llm",
+      "name": "大语言模型",
+      "difficulty": 4,
+      "prerequisites": [
+        "pretrain"
+      ]
+    },
+    {
+      "id": "build",
+      "name": "模型搭建",
+      "difficulty": 3,
+      "prerequisites": [
+        "transformer"
+      ]
+    },
+    {
+      "id": "training",
+      "name": "模型训练流程",
+      "difficulty": 4,
+      "prerequisites": [
+        "build",
+        "pretrain"
+      ]
+    },
+    {
+      "id": "rag",
+      "name": "检索增强生成 RAG",
+      "difficulty": 4,
+      "prerequisites": [
+        "llm"
+      ]
+    },
+    {
+      "id": "agent",
+      "name": "大模型智能体 Agent",
+      "difficulty": 5,
+      "prerequisites": [
+        "llm",
+        "rag"
+      ]
+    },
+    {
+      "id": "rl",
+      "name": "强化学习",
+      "difficulty": 5,
+      "prerequisites": [
+        "llm"
+      ]
+    }
+  ],
+  "triples": [
+    [
+      "agent",
+      "前置知识",
+      "llm"
+    ],
+    [
+      "agent",
+      "前置知识",
+      "rag"
+    ],
+    [
+      "agent",
+      "相关课程",
+      "rag"
+    ],
+    [
+      "agent",
+      "相关课程",
+      "rl"
+    ],
+    [
+      "attention",
+      "前置知识",
+      "nlp"
+    ],
+    [
+      "attention",
+      "后续课程",
+      "transformer"
+    ],
+    [
+      "build",
+      "前置知识",
+      "transformer"
+    ],
+    [
+      "build",
+      "后续课程",
+      "training"
+    ],
+    [
+      "build",
+      "相关课程",
+      "pretrain"
+    ],
+    [
+      "llm",
+      "前置知识",
+      "pretrain"
+    ],
+    [
+      "llm",
+      "后续课程",
+      "agent"
+    ],
+    [
+      "llm",
+      "后续课程",
+      "rag"
+    ],
+    [
+      "llm",
+      "后续课程",
+      "rl"
+    ],
+    [
+      "llm",
+      "相关课程",
+      "training"
+    ],
+    [
+      "nlp",
+      "后续课程",
+      "attention"
+    ],
+    [
+      "pretrain",
+      "前置知识",
+      "transformer"
+    ],
+    [
+      "pretrain",
+      "后续课程",
+      "llm"
+    ],
+    [
+      "pretrain",
+      "后续课程",
+      "training"
+    ],
+    [
+      "pretrain",
+      "相关课程",
+      "build"
+    ],
+    [
+      "rag",
+      "前置知识",
+      "llm"
+    ],
+    [
+      "rag",
+      "后续课程",
+      "agent"
+    ],
+    [
+      "rag",
+      "相关课程",
+      "agent"
+    ],
+    [
+      "rag",
+      "相关课程",
+      "rl"
+    ],
+    [
+      "rl",
+      "前置知识",
+      "llm"
+    ],
+    [
+      "rl",
+      "相关课程",
+      "agent"
+    ],
+    [
+      "rl",
+      "相关课程",
+      "rag"
+    ],
+    [
+      "training",
+      "前置知识",
+      "build"
+    ],
+    [
+      "training",
+      "前置知识",
+      "pretrain"
+    ],
+    [
+      "training",
+      "相关课程",
+      "llm"
+    ],
+    [
+      "transformer",
+      "前置知识",
+      "attention"
+    ],
+    [
+      "transformer",
+      "后续课程",
+      "build"
+    ],
+    [
+      "transformer",
+      "后续课程",
+      "pretrain"
+    ]
+  ],
+  "source": "legacy/knowledge.json 原项目10个课程，前置关系、反向后续关系和共享先修相关关系"
+}

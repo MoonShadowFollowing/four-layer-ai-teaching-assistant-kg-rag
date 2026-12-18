@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" style="background:#ffffff;font-family:'Microsoft YaHei',sans-serif;">
+<text x="380" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">五类事实篡改压力测试检出数对比（每类 12 例，共 60 例）</text>
+<rect x="200" y="48" width="14" height="14" fill="#94a3b8" rx="2"/>
+<text x="220" y="60" font-size="13" fill="#334155">整段判定检出风险数</text>
+<rect x="410" y="48" width="14" height="14" fill="#2563eb" rx="2"/>
+<text x="430" y="60" font-size="13" fill="#334155">逐句校验检出风险数</text>
+<line x1="80" y1="335" x2="720" y2="335" stroke="#334155" stroke-width="1"/>
+<text x="70" y="339" text-anchor="end" font-size="12" fill="#475569">0</text>
+<line x1="80" y1="275" x2="720" y2="275" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="279" text-anchor="end" font-size="12" fill="#475569">3</text>
+<line x1="80" y1="215" x2="720" y2="215" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="219" text-anchor="end" font-size="12" fill="#475569">6</text>
+<line x1="80" y1="155" x2="720" y2="155" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="159" text-anchor="end" font-size="12" fill="#475569">9</text>
+<line x1="80" y1="95" x2="720" y2="95" stroke="#e2e8f0" stroke-width="1"/>
+<text x="70" y="99" text-anchor="end" font-size="12" fill="#475569">12</text>
+<line x1="80" y1="95" x2="80" y2="335" stroke="#334155" stroke-width="1"/>
+<text x="28" y="215" text-anchor="middle" font-size="12" fill="#475569" transform="rotate(-90 28 215)">检出风险样本数 (例)</text>
+<rect x="110" y="335" width="30" height="0" fill="#94a3b8" rx="2"/>
+<text x="125" y="329" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">0</text>
+<rect x="148" y="335" width="30" height="0" fill="#2563eb" rx="2"/>
+<text x="163" y="329" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">0</text>
+<text x="144" y="359" text-anchor="middle" font-size="13" fill="#1e293b">正确原文</text>
+<text x="144" y="379" text-anchor="middle" font-size="11" fill="#64748b">(应放行)</text>
+<rect x="238" y="95" width="30" height="240" fill="#94a3b8" rx="2"/>
+<text x="253" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">12</text>
+<rect x="276" y="95" width="30" height="240" fill="#2563eb" rx="2"/>
+<text x="291" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">12</text>
+<text x="272" y="359" text-anchor="middle" font-size="13" fill="#1e293b">篡改数字</text>
+<rect x="366" y="95" width="30" height="240" fill="#94a3b8" rx="2"/>
+<text x="381" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">12</text>
+<rect x="404" y="95" width="30" height="240" fill="#2563eb" rx="2"/>
+<text x="419" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">12</text>
+<text x="400" y="359" text-anchor="middle" font-size="13" fill="#1e293b">追加否定</text>
+<rect x="494" y="95" width="30" height="240" fill="#94a3b8" rx="2"/>
+<text x="509" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">12</text>
+<rect x="532" y="95" width="30" height="240" fill="#2563eb" rx="2"/>
+<text x="547" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">12</text>
+<text x="528" y="359" text-anchor="middle" font-size="13" fill="#1e293b">整篇错配</text>
+<rect x="622" y="335" width="30" height="0" fill="#94a3b8" rx="2"/>
+<text x="637" y="329" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">0</text>
+<rect x="660" y="95" width="30" height="240" fill="#dc2626" rx="2"/>
+<text x="675" y="89" text-anchor="middle" font-size="12" font-weight="bold" fill="#dc2626">12</text>
+<text x="656" y="359" text-anchor="middle" font-size="13" fill="#1e293b">混合拼接</text>
+<text x="656" y="379" text-anchor="middle" font-size="11" fill="#64748b">(关键对比)</text>
+</svg>

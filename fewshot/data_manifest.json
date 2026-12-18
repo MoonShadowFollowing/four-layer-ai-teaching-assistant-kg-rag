@@ -1,0 +1,41 @@
+[
+  {
+    "split": "val",
+    "classes": 16,
+    "images": 9600,
+    "source_shape": [
+      9600,
+      84,
+      84,
+      3
+    ],
+    "checksum": "md5:c1145a80890b88d54a67d6e0022d53a5",
+    "source": "https://zenodo.org/api/records/7978538/files/mini-imagenet-cache-validation.pkl/content"
+  },
+  {
+    "split": "test",
+    "classes": 20,
+    "images": 12000,
+    "source_shape": [
+      12000,
+      84,
+      84,
+      3
+    ],
+    "checksum": "md5:389b6c59d348b2e1ae9610f00a5e6724",
+    "source": "https://zenodo.org/api/records/7978538/files/mini-imagenet-cache-test.pkl/content"
+  },
+  {
+    "split": "train",
+    "classes": 64,
+    "images": 38400,
+    "source_shape": [
+      38400,
+      84,
+      84,
+      3
+    ],
+    "checksum": "md5:ee4e80dc7b716f3ceec891d199b5277a",
+    "source": "https://zenodo.org/api/records/7978538/files/mini-imagenet-cache-train.pkl/content"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "previous_knowledge_sha256": "3cd7da700bc5a86bfeb0609449022c8a3403f9cc83d6e3e06a1501d072bafd35",
+  "reused_entities": 10,
+  "new_entities": 7,
+  "integration": "new standalone visual-learning experiment; extended KG is import-ready, not yet loaded into previous UI",
+  "previous_results_unchanged": true
+}

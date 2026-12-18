@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地运行产物（结果为版本化文件，不忽略；这里只忽略临时文件）
+*.log
+*.tmp
+~$*
+.ipynb_checkpoints/
+
+# 小样本真实训练的数据与权重（体积大，不入库）
+fewshot/data/
+fewshot/mini-imagenet/
+fewshot/checkpoints/
+fewshot/*.pt
+fewshot/*.pth
+
+# 课程材料与压缩包（按课程要求不入库）
+*.zip
+*.7z
+*.rar
+*.pptx
+*.docx
+*.pdf
+
+# 课程论文正文与课堂材料只留本地，仓库只发布代码与数据
+Gemini 课程报告.md
+*课程报告*.md
+_课程材料_*/

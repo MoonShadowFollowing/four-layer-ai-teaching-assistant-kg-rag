@@ -1,0 +1,10 @@
+# 只有 fewshot/ 下的真实小样本训练需要这些依赖。
+# 主流程（python app.py、决策层、搜索层、跨语言检索与校验）不需要安装任何第三方包。
+#
+#   pip install -r requirements-train.txt
+#   python fewshot/prepare_data.py      # 需要自备 mini-ImageNet
+#   python fewshot/real_upgrade.py
+
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24

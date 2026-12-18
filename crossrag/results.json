@@ -1,0 +1,1099 @@
+{
+  "status": "REAL_SMALL_ENCODER_TRAINING_SELF_AUTHORED_TEACHING_DATA_NOT_LLM_BENCHMARK",
+  "metrics": {
+    "lexical": {
+      "answer_accuracy": 0.5,
+      "recall_at_3": 0.5,
+      "coverage": 0.4230769230769231,
+      "unsupported_proxy": 0.0,
+      "n": 26,
+      "answerable_n": 24,
+      "traces": [
+        {
+          "id": "rag_3",
+          "gold": "rag",
+          "pred": "rag",
+          "accepted": true
+        },
+        {
+          "id": "rag_4",
+          "gold": "rag",
+          "pred": "rag",
+          "accepted": true
+        },
+        {
+          "id": "kg_3",
+          "gold": "kg",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "kg_4",
+          "gold": "kg",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "bfs_3",
+          "gold": "bfs",
+          "pred": "bfs",
+          "accepted": true
+        },
+        {
+          "id": "bfs_4",
+          "gold": "bfs",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "astar_3",
+          "gold": "astar",
+          "pred": "astar",
+          "accepted": true
+        },
+        {
+          "id": "astar_4",
+          "gold": "astar",
+          "pred": "astar",
+          "accepted": true
+        },
+        {
+          "id": "mcts_3",
+          "gold": "mcts",
+          "pred": "mcts",
+          "accepted": true
+        },
+        {
+          "id": "mcts_4",
+          "gold": "mcts",
+          "pred": "mcts",
+          "accepted": true
+        },
+        {
+          "id": "ga_3",
+          "gold": "ga",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "ga_4",
+          "gold": "ga",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "cnn_3",
+          "gold": "cnn",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "cnn_4",
+          "gold": "cnn",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "maml_3",
+          "gold": "maml",
+          "pred": "maml",
+          "accepted": true
+        },
+        {
+          "id": "maml_4",
+          "gold": "maml",
+          "pred": "maml",
+          "accepted": true
+        },
+        {
+          "id": "prototype_3",
+          "gold": "prototype",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "prototype_4",
+          "gold": "prototype",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "calibration_3",
+          "gold": "calibration",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "calibration_4",
+          "gold": "calibration",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "overfit_3",
+          "gold": "overfit",
+          "pred": "overfit",
+          "accepted": true
+        },
+        {
+          "id": "overfit_4",
+          "gold": "overfit",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "contrastive_3",
+          "gold": "contrastive",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "contrastive_4",
+          "gold": "contrastive",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "unknown_2",
+          "gold": null,
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "unknown_3",
+          "gold": null,
+          "pred": null,
+          "accepted": false
+        }
+      ]
+    },
+    "dense": {
+      "answer_accuracy": 0.8846153846153846,
+      "recall_at_3": 0.9583333333333334,
+      "coverage": 0.8461538461538461,
+      "unsupported_proxy": 0.045454545454545456,
+      "n": 26,
+      "answerable_n": 24,
+      "traces": [
+        {
+          "id": "rag_3",
+          "gold": "rag",
+          "pred": "rag",
+          "accepted": true
+        },
+        {
+          "id": "rag_4",
+          "gold": "rag",
+          "pred": "rag",
+          "accepted": true
+        },
+        {
+          "id": "kg_3",
+          "gold": "kg",
+          "pred": "kg",
+          "accepted": true
+        },
+        {
+          "id": "kg_4",
+          "gold": "kg",
+          "pred": "kg",
+          "accepted": true
+        },
+        {
+          "id": "bfs_3",
+          "gold": "bfs",
+          "pred": "bfs",
+          "accepted": true
+        },
+        {
+          "id": "bfs_4",
+          "gold": "bfs",
+          "pred": "bfs",
+          "accepted": true
+        },
+        {
+          "id": "astar_3",
+          "gold": "astar",
+          "pred": "astar",
+          "accepted": true
+        },
+        {
+          "id": "astar_4",
+          "gold": "astar",
+          "pred": "astar",
+          "accepted": true
+        },
+        {
+          "id": "mcts_3",
+          "gold": "mcts",
+          "pred": "mcts",
+          "accepted": true
+        },
+        {
+          "id": "mcts_4",
+          "gold": "mcts",
+          "pred": "mcts",
+          "accepted": true
+        },
+        {
+          "id": "ga_3",
+          "gold": "ga",
+          "pred": "ga",
+          "accepted": true
+        },
+        {
+          "id": "ga_4",
+          "gold": "ga",
+          "pred": "ga",
+          "accepted": true
+        },
+        {
+          "id": "cnn_3",
+          "gold": "cnn",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "cnn_4",
+          "gold": "cnn",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "maml_3",
+          "gold": "maml",
+          "pred": "maml",
+          "accepted": true
+        },
+        {
+          "id": "maml_4",
+          "gold": "maml",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "prototype_3",
+          "gold": "prototype",
+          "pred": "prototype",
+          "accepted": true
+        },
+        {
+          "id": "prototype_4",
+          "gold": "prototype",
+          "pred": "prototype",
+          "accepted": true
+        },
+        {
+          "id": "calibration_3",
+          "gold": "calibration",
+          "pred": "calibration",
+          "accepted": true
+        },
+        {
+          "id": "calibration_4",
+          "gold": "calibration",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "overfit_3",
+          "gold": "overfit",
+          "pred": "overfit",
+          "accepted": true
+        },
+        {
+          "id": "overfit_4",
+          "gold": "overfit",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "contrastive_3",
+          "gold": "contrastive",
+          "pred": "contrastive",
+          "accepted": true
+        },
+        {
+          "id": "contrastive_4",
+          "gold": "contrastive",
+          "pred": "contrastive",
+          "accepted": true
+        },
+        {
+          "id": "unknown_2",
+          "gold": null,
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "unknown_3",
+          "gold": null,
+          "pred": null,
+          "accepted": false
+        }
+      ]
+    },
+    "hybrid": {
+      "answer_accuracy": 0.8846153846153846,
+      "recall_at_3": 0.9583333333333334,
+      "coverage": 0.8461538461538461,
+      "unsupported_proxy": 0.045454545454545456,
+      "n": 26,
+      "answerable_n": 24,
+      "traces": [
+        {
+          "id": "rag_3",
+          "gold": "rag",
+          "pred": "rag",
+          "accepted": true
+        },
+        {
+          "id": "rag_4",
+          "gold": "rag",
+          "pred": "rag",
+          "accepted": true
+        },
+        {
+          "id": "kg_3",
+          "gold": "kg",
+          "pred": "kg",
+          "accepted": true
+        },
+        {
+          "id": "kg_4",
+          "gold": "kg",
+          "pred": "kg",
+          "accepted": true
+        },
+        {
+          "id": "bfs_3",
+          "gold": "bfs",
+          "pred": "bfs",
+          "accepted": true
+        },
+        {
+          "id": "bfs_4",
+          "gold": "bfs",
+          "pred": "bfs",
+          "accepted": true
+        },
+        {
+          "id": "astar_3",
+          "gold": "astar",
+          "pred": "astar",
+          "accepted": true
+        },
+        {
+          "id": "astar_4",
+          "gold": "astar",
+          "pred": "astar",
+          "accepted": true
+        },
+        {
+          "id": "mcts_3",
+          "gold": "mcts",
+          "pred": "mcts",
+          "accepted": true
+        },
+        {
+          "id": "mcts_4",
+          "gold": "mcts",
+          "pred": "mcts",
+          "accepted": true
+        },
+        {
+          "id": "ga_3",
+          "gold": "ga",
+          "pred": "ga",
+          "accepted": true
+        },
+        {
+          "id": "ga_4",
+          "gold": "ga",
+          "pred": "ga",
+          "accepted": true
+        },
+        {
+          "id": "cnn_3",
+          "gold": "cnn",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "cnn_4",
+          "gold": "cnn",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "maml_3",
+          "gold": "maml",
+          "pred": "maml",
+          "accepted": true
+        },
+        {
+          "id": "maml_4",
+          "gold": "maml",
+          "pred": "cnn",
+          "accepted": true
+        },
+        {
+          "id": "prototype_3",
+          "gold": "prototype",
+          "pred": "prototype",
+          "accepted": true
+        },
+        {
+          "id": "prototype_4",
+          "gold": "prototype",
+          "pred": "prototype",
+          "accepted": true
+        },
+        {
+          "id": "calibration_3",
+          "gold": "calibration",
+          "pred": "calibration",
+          "accepted": true
+        },
+        {
+          "id": "calibration_4",
+          "gold": "calibration",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "overfit_3",
+          "gold": "overfit",
+          "pred": "overfit",
+          "accepted": true
+        },
+        {
+          "id": "overfit_4",
+          "gold": "overfit",
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "contrastive_3",
+          "gold": "contrastive",
+          "pred": "contrastive",
+          "accepted": true
+        },
+        {
+          "id": "contrastive_4",
+          "gold": "contrastive",
+          "pred": "contrastive",
+          "accepted": true
+        },
+        {
+          "id": "unknown_2",
+          "gold": null,
+          "pred": null,
+          "accepted": false
+        },
+        {
+          "id": "unknown_3",
+          "gold": null,
+          "pred": null,
+          "accepted": false
+        }
+      ]
+    }
+  },
+  "failures": [
+    {
+      "method": "lexical",
+      "question": "Maarifa huandikwaje katika grafu?",
+      "gold": "kg",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Mahusiano ya entiti yako wapi?",
+      "gold": "kg",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Utafutaji wa upana unaendaje?",
+      "gold": "bfs",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+      "gold": "ga",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+      "gold": "ga",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Konvolusheni husaidiaje katika picha?",
+      "gold": "cnn",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Sampuli zenye lebo huunda nini kwa darasa?",
+      "gold": "prototype",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+      "gold": "prototype",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Urekebishaji hubadilisha vipengele vipi?",
+      "gold": "calibration",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Kwa nini kutumia takwimu rejea za vipengele?",
+      "gold": "calibration",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+      "gold": "overfit",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Kwa nini kutenganisha sampuli hasi?",
+      "gold": "contrastive",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "lexical",
+      "question": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+      "gold": "contrastive",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "dense",
+      "question": "Vigezo vya awali vya MAML vina faida gani?",
+      "gold": "maml",
+      "pred": "cnn",
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "dense",
+      "question": "Kwa nini kutumia takwimu rejea za vipengele?",
+      "gold": "calibration",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "dense",
+      "question": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+      "gold": "overfit",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "hybrid",
+      "question": "Vigezo vya awali vya MAML vina faida gani?",
+      "gold": "maml",
+      "pred": "cnn",
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "hybrid",
+      "question": "Kwa nini kutumia takwimu rejea za vipengele?",
+      "gold": "calibration",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    },
+    {
+      "method": "hybrid",
+      "question": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+      "gold": "overfit",
+      "pred": null,
+      "reason": "闭集小词表语义表示或拒答阈值失败"
+    }
+  ],
+  "consistency": {
+    "n": 36,
+    "accuracy": 0.9722222222222222,
+    "cases": [
+      {
+        "doc": "rag",
+        "kind": "positive",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.34224114675829836,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "rag",
+        "kind": "number",
+        "claim": "RAG retrieves external documents before generating an answer. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.8316836796164644,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "rag",
+        "kind": "unrelated",
+        "claim": "Triples connect entities through named relations.",
+        "result": {
+          "status": "risk",
+          "score": -0.0835218550247479,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "kg",
+        "kind": "positive",
+        "claim": "Triples connect entities through named relations.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.6010045715487464,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "kg",
+        "kind": "number",
+        "claim": "A knowledge graph represents entities and relationships as triples. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.7866746709524238,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "kg",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.09753097813392834,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "bfs",
+        "kind": "positive",
+        "claim": "A FIFO queue supports breadth first traversal.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.6705926808291753,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "bfs",
+        "kind": "number",
+        "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.8630036189141315,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "bfs",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": 0.0012254622395573005,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "astar",
+        "kind": "positive",
+        "claim": "The priority combines path cost and estimated remaining cost.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.4382075777308616,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "astar",
+        "kind": "number",
+        "claim": "A star ranks nodes by f equals g plus h. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.8885230249114955,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "astar",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.24960901906579927,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "mcts",
+        "kind": "positive",
+        "claim": "Tree search uses simulated outcomes to update node values.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.4107320310063336,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "mcts",
+        "kind": "number",
+        "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.8598083210751815,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "mcts",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.06916203680060991,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "ga",
+        "kind": "positive",
+        "claim": "Candidate solutions change through mutation and crossover.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.7661945016718097,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "ga",
+        "kind": "number",
+        "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.8653800889758655,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "ga",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": 0.062085369582532614,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "cnn",
+        "kind": "positive",
+        "claim": "Convolution filters identify local patterns in images.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.6393969220210839,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "cnn",
+        "kind": "number",
+        "claim": "A convolutional neural network extracts local image features using convolution filters. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.894088480615928,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "cnn",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.19778865889266342,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "maml",
+        "kind": "positive",
+        "claim": "Meta learning finds parameters suitable for rapid adaptation.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.4026347066797543,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "maml",
+        "kind": "number",
+        "claim": "MAML learns an initialization that can adapt using a few gradient steps. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.8634414003938742,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "maml",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.08290377059679967,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "prototype",
+        "kind": "positive",
+        "claim": "A prototype averages support features within each class.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.5856850753189203,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "prototype",
+        "kind": "number",
+        "claim": "A class prototype is the mean feature vector of its labeled support examples. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.9064972669546327,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "prototype",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": 0.09838289086458267,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "calibration",
+        "kind": "positive",
+        "claim": "Reference statistics rescale feature dimensions.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.6229296383049175,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "calibration",
+        "kind": "number",
+        "claim": "Feature calibration adjusts feature statistics using reference means and variances. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.9142905859416585,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "calibration",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.3408724054570012,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "overfit",
+        "kind": "positive",
+        "claim": "A model may memorize training examples and fail on new data.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.657709245431239,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "overfit",
+        "kind": "number",
+        "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.907401012800168,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "overfit",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.04138772525115014,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "contrastive",
+        "kind": "positive",
+        "claim": "Related examples become closer while unrelated examples become farther apart.",
+        "result": {
+          "status": "supported_candidate",
+          "score": 0.33902784135595043,
+          "issues": [],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "contrastive",
+        "kind": "number",
+        "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. This method needs 9999 examples.",
+        "result": {
+          "status": "risk",
+          "score": 0.9096191376726914,
+          "issues": [
+            "证据未出现的数字：9999"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      },
+      {
+        "doc": "contrastive",
+        "kind": "unrelated",
+        "claim": "Retrieval supplies evidence for answer generation.",
+        "result": {
+          "status": "risk",
+          "score": -0.025706701160389225,
+          "issues": [
+            "语义支持分不足"
+          ],
+          "meaning": "相似度是支持线索，不等于事实正确概率"
+        }
+      }
+    ]
+  },
+  "native_llm": {
+    "status": "NOT_RUN_NO_CONFIGURED_LLM",
+    "accuracy": null,
+    "hallucination_rate": null
+  },
+  "limits": [
+    "Question paraphrases split within the same concepts; no unseen-topic evaluation",
+    "Swahili has not received native-speaker review",
+    "Evidence extraction is not LLM generation",
+    "Unsupported proxy measures wrong-document answers, not open-world factual hallucinations",
+    "Quality values are manually supplied source metadata",
+    "Small dataset; single seed; no significance claims"
+  ]
+}

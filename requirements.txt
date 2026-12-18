@@ -1,0 +1,4 @@
+# 主流程（网页、决策层、搜索层、跨语言检索与校验）只依赖 Python 3.10+ 标准库。
+# 这个文件故意保持为空依赖列表：直接 `python app.py` 即可运行，无需 pip install。
+#
+# 需要第三方的只有 fewshot/ 下的真实小样本训练，见 requirements-train.txt。

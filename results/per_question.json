@@ -1,0 +1,782 @@
+{
+  "BFS": [
+    {
+      "id": "course-65",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.03820005804300308
+    },
+    {
+      "id": "course-66",
+      "correct": 1,
+      "expanded": 7,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.020899809896945953
+    },
+    {
+      "id": "course-67",
+      "correct": 1,
+      "expanded": 16,
+      "steps": 3,
+      "redundancy": 0.0625,
+      "ms": 0.036699697375297546
+    },
+    {
+      "id": "course-68",
+      "correct": 1,
+      "expanded": 17,
+      "steps": 3,
+      "redundancy": 0.058823529411764705,
+      "ms": 0.03569945693016052
+    },
+    {
+      "id": "course-69",
+      "correct": 1,
+      "expanded": 35,
+      "steps": 4,
+      "redundancy": 0.11428571428571428,
+      "ms": 0.07660035043954849
+    },
+    {
+      "id": "course-70",
+      "correct": 1,
+      "expanded": 36,
+      "steps": 4,
+      "redundancy": 0.1111111111111111,
+      "ms": 0.07440056651830673
+    },
+    {
+      "id": "course-71",
+      "correct": 1,
+      "expanded": 37,
+      "steps": 4,
+      "redundancy": 0.10810810810810811,
+      "ms": 0.0750003382563591
+    },
+    {
+      "id": "course-72",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.018100254237651825
+    },
+    {
+      "id": "course-73",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.014800578355789185
+    },
+    {
+      "id": "course-74",
+      "correct": 1,
+      "expanded": 15,
+      "steps": 3,
+      "redundancy": 0.06666666666666667,
+      "ms": 0.035099685192108154
+    },
+    {
+      "id": "course-75",
+      "correct": 1,
+      "expanded": 16,
+      "steps": 3,
+      "redundancy": 0.0625,
+      "ms": 0.038499943912029266
+    },
+    {
+      "id": "course-76",
+      "correct": 1,
+      "expanded": 18,
+      "steps": 3,
+      "redundancy": 0.05555555555555555,
+      "ms": 0.04350021481513977
+    },
+    {
+      "id": "course-77",
+      "correct": 1,
+      "expanded": 20,
+      "steps": 3,
+      "redundancy": 0.05,
+      "ms": 0.04770047962665558
+    },
+    {
+      "id": "course-78",
+      "correct": 1,
+      "expanded": 34,
+      "steps": 4,
+      "redundancy": 0.11764705882352941,
+      "ms": 0.07720012217760086
+    },
+    {
+      "id": "course-79",
+      "correct": 1,
+      "expanded": 35,
+      "steps": 4,
+      "redundancy": 0.11428571428571428,
+      "ms": 0.08489936590194702
+    },
+    {
+      "id": "course-80",
+      "correct": 1,
+      "expanded": 36,
+      "steps": 4,
+      "redundancy": 0.1111111111111111,
+      "ms": 0.07539987564086914
+    }
+  ],
+  "A*_manual": [
+    {
+      "id": "course-65",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.10159984230995178
+    },
+    {
+      "id": "course-66",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.05520042032003403
+    },
+    {
+      "id": "course-67",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.04499964416027069
+    },
+    {
+      "id": "course-68",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.03970041871070862
+    },
+    {
+      "id": "course-69",
+      "correct": 1,
+      "expanded": 8,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.04979968070983887
+    },
+    {
+      "id": "course-70",
+      "correct": 1,
+      "expanded": 8,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.04970002919435501
+    },
+    {
+      "id": "course-71",
+      "correct": 1,
+      "expanded": 8,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.040500424802303314
+    },
+    {
+      "id": "course-72",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.026599504053592682
+    },
+    {
+      "id": "course-73",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.026100315153598785
+    },
+    {
+      "id": "course-74",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.03719981759786606
+    },
+    {
+      "id": "course-75",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.026899389922618866
+    },
+    {
+      "id": "course-76",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.026999972760677338
+    },
+    {
+      "id": "course-77",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.028300099074840546
+    },
+    {
+      "id": "course-78",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.030199997127056122
+    },
+    {
+      "id": "course-79",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.028899870812892914
+    },
+    {
+      "id": "course-80",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.02569984644651413
+    }
+  ],
+  "A*_GA": [
+    {
+      "id": "course-65",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.018899329006671906
+    },
+    {
+      "id": "course-66",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.017399899661540985
+    },
+    {
+      "id": "course-67",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.02350006252527237
+    },
+    {
+      "id": "course-68",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.023200176656246185
+    },
+    {
+      "id": "course-69",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.028699636459350586
+    },
+    {
+      "id": "course-70",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.028699636459350586
+    },
+    {
+      "id": "course-71",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.02619996666908264
+    },
+    {
+      "id": "course-72",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.015400350093841553
+    },
+    {
+      "id": "course-73",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.015099532902240753
+    },
+    {
+      "id": "course-74",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.021299347281455994
+    },
+    {
+      "id": "course-75",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.021199695765972137
+    },
+    {
+      "id": "course-76",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.02149958163499832
+    },
+    {
+      "id": "course-77",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.024199485778808594
+    },
+    {
+      "id": "course-78",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.026800669729709625
+    },
+    {
+      "id": "course-79",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.026299618184566498
+    },
+    {
+      "id": "course-80",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.02420041710138321
+    }
+  ],
+  "A*_GA_ML": [
+    {
+      "id": "course-65",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.06449967622756958
+    },
+    {
+      "id": "course-66",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.040199607610702515
+    },
+    {
+      "id": "course-67",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.056500546634197235
+    },
+    {
+      "id": "course-68",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.053600408136844635
+    },
+    {
+      "id": "course-69",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.04499964416027069
+    },
+    {
+      "id": "course-70",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.04329998046159744
+    },
+    {
+      "id": "course-71",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.04039984196424484
+    },
+    {
+      "id": "course-72",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.02329982817173004
+    },
+    {
+      "id": "course-73",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.02290029078722
+    },
+    {
+      "id": "course-74",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.03249943256378174
+    },
+    {
+      "id": "course-75",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.0320998951792717
+    },
+    {
+      "id": "course-76",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.037400051951408386
+    },
+    {
+      "id": "course-77",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.039099715650081635
+    },
+    {
+      "id": "course-78",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.041600316762924194
+    },
+    {
+      "id": "course-79",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.04249997437000275
+    },
+    {
+      "id": "course-80",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.0371001660823822
+    }
+  ],
+  "Hybrid": [
+    {
+      "id": "course-65",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.019399449229240417
+    },
+    {
+      "id": "course-66",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.01659989356994629
+    },
+    {
+      "id": "course-67",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.024300068616867065
+    },
+    {
+      "id": "course-68",
+      "correct": 1,
+      "expanded": 6,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.024300068616867065
+    },
+    {
+      "id": "course-69",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.02059992402791977
+    },
+    {
+      "id": "course-70",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.02039968967437744
+    },
+    {
+      "id": "course-71",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.02059992402791977
+    },
+    {
+      "id": "course-72",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.010100193321704865
+    },
+    {
+      "id": "course-73",
+      "correct": 1,
+      "expanded": 3,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.012699514627456665
+    },
+    {
+      "id": "course-74",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.013499520719051361
+    },
+    {
+      "id": "course-75",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.01380033791065216
+    },
+    {
+      "id": "course-76",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.017999671399593353
+    },
+    {
+      "id": "course-77",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 3,
+      "redundancy": 0.0,
+      "ms": 0.017399899661540985
+    },
+    {
+      "id": "course-78",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.017399899661540985
+    },
+    {
+      "id": "course-79",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.017200596630573273
+    },
+    {
+      "id": "course-80",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 4,
+      "redundancy": 0.0,
+      "ms": 0.017199665307998657
+    }
+  ],
+  "MCTS": [
+    {
+      "id": "course-65",
+      "correct": 1,
+      "expanded": 5,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.08799973875284195
+    },
+    {
+      "id": "course-66",
+      "correct": 1,
+      "expanded": 11,
+      "steps": 2,
+      "redundancy": 0.09090909090909091,
+      "ms": 0.11490005999803543
+    },
+    {
+      "id": "course-67",
+      "correct": 1,
+      "expanded": 27,
+      "steps": 3,
+      "redundancy": 0.14814814814814814,
+      "ms": 0.2047000452876091
+    },
+    {
+      "id": "course-68",
+      "correct": 1,
+      "expanded": 19,
+      "steps": 3,
+      "redundancy": 0.10526315789473684,
+      "ms": 0.1443997025489807
+    },
+    {
+      "id": "course-69",
+      "correct": 1,
+      "expanded": 51,
+      "steps": 4,
+      "redundancy": 0.2549019607843137,
+      "ms": 0.45059993863105774
+    },
+    {
+      "id": "course-70",
+      "correct": 1,
+      "expanded": 78,
+      "steps": 4,
+      "redundancy": 0.41025641025641024,
+      "ms": 0.7332004606723785
+    },
+    {
+      "id": "course-71",
+      "correct": 1,
+      "expanded": 54,
+      "steps": 4,
+      "redundancy": 0.2777777777777778,
+      "ms": 0.5286997184157372
+    },
+    {
+      "id": "course-72",
+      "correct": 1,
+      "expanded": 8,
+      "steps": 2,
+      "redundancy": 0.125,
+      "ms": 0.06680004298686981
+    },
+    {
+      "id": "course-73",
+      "correct": 1,
+      "expanded": 4,
+      "steps": 2,
+      "redundancy": 0.0,
+      "ms": 0.03889948129653931
+    },
+    {
+      "id": "course-74",
+      "correct": 1,
+      "expanded": 16,
+      "steps": 3,
+      "redundancy": 0.0625,
+      "ms": 0.11369958519935608
+    },
+    {
+      "id": "course-75",
+      "correct": 1,
+      "expanded": 22,
+      "steps": 3,
+      "redundancy": 0.045454545454545456,
+      "ms": 0.1539001241326332
+    },
+    {
+      "id": "course-76",
+      "correct": 1,
+      "expanded": 25,
+      "steps": 3,
+      "redundancy": 0.12,
+      "ms": 0.16380008310079575
+    },
+    {
+      "id": "course-77",
+      "correct": 1,
+      "expanded": 26,
+      "steps": 3,
+      "redundancy": 0.15384615384615385,
+      "ms": 0.2443995326757431
+    },
+    {
+      "id": "course-78",
+      "correct": 1,
+      "expanded": 121,
+      "steps": 4,
+      "redundancy": 0.6115702479338843,
+      "ms": 0.7796995341777802
+    },
+    {
+      "id": "course-79",
+      "correct": 1,
+      "expanded": 73,
+      "steps": 4,
+      "redundancy": 0.3835616438356164,
+      "ms": 0.6300993263721466
+    },
+    {
+      "id": "course-80",
+      "correct": 1,
+      "expanded": 46,
+      "steps": 4,
+      "redundancy": 0.1956521739130435,
+      "ms": 0.5348008126020432
+    }
+  ]
+}

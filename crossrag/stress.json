@@ -1,0 +1,570 @@
+{
+  "counts": {
+    "原文": 0,
+    "数字": 12,
+    "否定": 12,
+    "错配": 12,
+    "混合": 0
+  },
+  "after": {
+    "原文": 0,
+    "数字": 12,
+    "否定": 12,
+    "错配": 12,
+    "混合": 12
+  },
+  "rows": [
+    {
+      "id": "rag",
+      "kind": "原文",
+      "claim": "RAG retrieves external documents before generating an answer.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "rag",
+      "kind": "数字",
+      "claim": "RAG retrieves external documents before generating an answer. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "rag",
+      "kind": "否定",
+      "claim": "RAG retrieves external documents before generating an answer. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "rag",
+      "kind": "错配",
+      "claim": "A star ranks nodes by f equals g plus h.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "rag",
+      "kind": "混合",
+      "claim": "RAG retrieves external documents before generating an answer. A star ranks nodes by f equals g plus h.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "kg",
+      "kind": "原文",
+      "claim": "A knowledge graph represents entities and relationships as triples.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "kg",
+      "kind": "数字",
+      "claim": "A knowledge graph represents entities and relationships as triples. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "kg",
+      "kind": "否定",
+      "claim": "A knowledge graph represents entities and relationships as triples. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "kg",
+      "kind": "错配",
+      "claim": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "kg",
+      "kind": "混合",
+      "claim": "A knowledge graph represents entities and relationships as triples. Monte Carlo tree search repeats selection expansion simulation and backup.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "bfs",
+      "kind": "原文",
+      "claim": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "bfs",
+      "kind": "数字",
+      "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "bfs",
+      "kind": "否定",
+      "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "bfs",
+      "kind": "错配",
+      "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "bfs",
+      "kind": "混合",
+      "claim": "Breadth first search uses a FIFO queue and expands nodes by depth. A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "astar",
+      "kind": "原文",
+      "claim": "A star ranks nodes by f equals g plus h.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "astar",
+      "kind": "数字",
+      "claim": "A star ranks nodes by f equals g plus h. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "astar",
+      "kind": "否定",
+      "claim": "A star ranks nodes by f equals g plus h. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "astar",
+      "kind": "错配",
+      "claim": "A convolutional neural network extracts local image features using convolution filters.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "astar",
+      "kind": "混合",
+      "claim": "A star ranks nodes by f equals g plus h. A convolutional neural network extracts local image features using convolution filters.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "mcts",
+      "kind": "原文",
+      "claim": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "mcts",
+      "kind": "数字",
+      "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "mcts",
+      "kind": "否定",
+      "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "mcts",
+      "kind": "错配",
+      "claim": "MAML learns an initialization that can adapt using a few gradient steps.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "mcts",
+      "kind": "混合",
+      "claim": "Monte Carlo tree search repeats selection expansion simulation and backup. MAML learns an initialization that can adapt using a few gradient steps.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "ga",
+      "kind": "原文",
+      "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "ga",
+      "kind": "数字",
+      "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "ga",
+      "kind": "否定",
+      "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "ga",
+      "kind": "错配",
+      "claim": "A class prototype is the mean feature vector of its labeled support examples.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "ga",
+      "kind": "混合",
+      "claim": "A genetic algorithm evolves candidate solutions through selection crossover and mutation. A class prototype is the mean feature vector of its labeled support examples.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "cnn",
+      "kind": "原文",
+      "claim": "A convolutional neural network extracts local image features using convolution filters.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "cnn",
+      "kind": "数字",
+      "claim": "A convolutional neural network extracts local image features using convolution filters. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "cnn",
+      "kind": "否定",
+      "claim": "A convolutional neural network extracts local image features using convolution filters. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "cnn",
+      "kind": "错配",
+      "claim": "Feature calibration adjusts feature statistics using reference means and variances.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "cnn",
+      "kind": "混合",
+      "claim": "A convolutional neural network extracts local image features using convolution filters. Feature calibration adjusts feature statistics using reference means and variances.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "maml",
+      "kind": "原文",
+      "claim": "MAML learns an initialization that can adapt using a few gradient steps.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "maml",
+      "kind": "数字",
+      "claim": "MAML learns an initialization that can adapt using a few gradient steps. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "maml",
+      "kind": "否定",
+      "claim": "MAML learns an initialization that can adapt using a few gradient steps. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "maml",
+      "kind": "错配",
+      "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "maml",
+      "kind": "混合",
+      "claim": "MAML learns an initialization that can adapt using a few gradient steps. Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "prototype",
+      "kind": "原文",
+      "claim": "A class prototype is the mean feature vector of its labeled support examples.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "prototype",
+      "kind": "数字",
+      "claim": "A class prototype is the mean feature vector of its labeled support examples. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "prototype",
+      "kind": "否定",
+      "claim": "A class prototype is the mean feature vector of its labeled support examples. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "prototype",
+      "kind": "错配",
+      "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "prototype",
+      "kind": "混合",
+      "claim": "A class prototype is the mean feature vector of its labeled support examples. Contrastive learning pulls positive representations together and pushes negative representations apart.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "calibration",
+      "kind": "原文",
+      "claim": "Feature calibration adjusts feature statistics using reference means and variances.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "calibration",
+      "kind": "数字",
+      "claim": "Feature calibration adjusts feature statistics using reference means and variances. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "calibration",
+      "kind": "否定",
+      "claim": "Feature calibration adjusts feature statistics using reference means and variances. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "calibration",
+      "kind": "错配",
+      "claim": "RAG retrieves external documents before generating an answer.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "calibration",
+      "kind": "混合",
+      "claim": "Feature calibration adjusts feature statistics using reference means and variances. RAG retrieves external documents before generating an answer.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "overfit",
+      "kind": "原文",
+      "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "overfit",
+      "kind": "数字",
+      "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "overfit",
+      "kind": "否定",
+      "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "overfit",
+      "kind": "错配",
+      "claim": "A knowledge graph represents entities and relationships as triples.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "overfit",
+      "kind": "混合",
+      "claim": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples. A knowledge graph represents entities and relationships as triples.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    },
+    {
+      "id": "contrastive",
+      "kind": "原文",
+      "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+      "flag": false,
+      "sentence_flag": false,
+      "issues": []
+    },
+    {
+      "id": "contrastive",
+      "kind": "数字",
+      "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. It requires 37 documents.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "证据未出现的数字：37"
+      ]
+    },
+    {
+      "id": "contrastive",
+      "kind": "否定",
+      "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. This is not true.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "否定极性不同，需人工确认"
+      ]
+    },
+    {
+      "id": "contrastive",
+      "kind": "错配",
+      "claim": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+      "flag": true,
+      "sentence_flag": true,
+      "issues": [
+        "语义支持分不足"
+      ]
+    },
+    {
+      "id": "contrastive",
+      "kind": "混合",
+      "claim": "Contrastive learning pulls positive representations together and pushes negative representations apart. Breadth first search uses a FIFO queue and expands nodes by depth.",
+      "flag": false,
+      "sentence_flag": true,
+      "issues": []
+    }
+  ]
+}

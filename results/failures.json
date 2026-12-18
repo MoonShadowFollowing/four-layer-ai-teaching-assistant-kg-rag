@@ -1,0 +1,214 @@
+[
+  {
+    "method": "BFS",
+    "budget": 8,
+    "question": {
+      "id": "course-67",
+      "start": "agent",
+      "relations": [
+        "前置知识",
+        "前置知识",
+        "前置知识"
+      ],
+      "hops": 3,
+      "text": "大模型智能体 Agent 沿 前置知识 → 前置知识 → 前置知识 可以到达哪个知识点？",
+      "answers": [
+        "pretrain",
+        "transformer"
+      ],
+      "split": "test"
+    },
+    "trace": {
+      "path": null,
+      "expanded": 8,
+      "generated": 19,
+      "redundancy": 0.0,
+      "steps": null,
+      "trace": [
+        {
+          "nodes": [
+            "agent"
+          ],
+          "relations": []
+        },
+        {
+          "nodes": [
+            "agent",
+            "llm"
+          ],
+          "relations": [
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rag"
+          ],
+          "relations": [
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rag"
+          ],
+          "relations": [
+            "相关课程"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rl"
+          ],
+          "relations": [
+            "相关课程"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "llm",
+            "pretrain"
+          ],
+          "relations": [
+            "前置知识",
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "llm",
+            "rag"
+          ],
+          "relations": [
+            "前置知识",
+            "后续课程"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "llm",
+            "rl"
+          ],
+          "relations": [
+            "前置知识",
+            "后续课程"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "method": "MCTS",
+    "budget": 8,
+    "question": {
+      "id": "course-66",
+      "start": "agent",
+      "relations": [
+        "前置知识",
+        "后续课程"
+      ],
+      "hops": 2,
+      "text": "大模型智能体 Agent 沿 前置知识 → 后续课程 可以到达哪个知识点？",
+      "answers": [
+        "rag",
+        "rl"
+      ],
+      "split": "test"
+    },
+    "trace": {
+      "path": null,
+      "expanded": 8,
+      "generated": 8,
+      "redundancy": 0.0,
+      "steps": null,
+      "trace": [
+        {
+          "nodes": [
+            "agent",
+            "rag"
+          ],
+          "relations": [
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rag"
+          ],
+          "relations": [
+            "相关课程"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "llm"
+          ],
+          "relations": [
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rl"
+          ],
+          "relations": [
+            "相关课程"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rag",
+            "llm"
+          ],
+          "relations": [
+            "前置知识",
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rag",
+            "rl"
+          ],
+          "relations": [
+            "相关课程",
+            "相关课程"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "llm",
+            "pretrain"
+          ],
+          "relations": [
+            "前置知识",
+            "前置知识"
+          ]
+        },
+        {
+          "nodes": [
+            "agent",
+            "rl",
+            "llm"
+          ],
+          "relations": [
+            "相关课程",
+            "前置知识"
+          ]
+        }
+      ]
+    }
+  }
+]

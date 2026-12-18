@@ -1,0 +1,648 @@
+{
+  "provenance": "SELF_AUTHORED_SWAHILI_ENGLISH_TEACHING_SET_NOT_PUBLIC_BENCHMARK",
+  "language_review": "Author-generated Swahili; native-speaker review pending",
+  "documents": [
+    {
+      "id": "rag",
+      "title": "RAG",
+      "text": "RAG retrieves external documents before generating an answer.",
+      "claim": "Retrieval supplies evidence for answer generation.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "rag_noise",
+      "title": "RAG course notice",
+      "text": "RAG course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "kg",
+      "title": "Knowledge graph",
+      "text": "A knowledge graph represents entities and relationships as triples.",
+      "claim": "Triples connect entities through named relations.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "kg_noise",
+      "title": "Knowledge graph course notice",
+      "text": "Knowledge graph course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "bfs",
+      "title": "BFS",
+      "text": "Breadth first search uses a FIFO queue and expands nodes by depth.",
+      "claim": "A FIFO queue supports breadth first traversal.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "bfs_noise",
+      "title": "BFS course notice",
+      "text": "BFS course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "astar",
+      "title": "A star",
+      "text": "A star ranks nodes by f equals g plus h.",
+      "claim": "The priority combines path cost and estimated remaining cost.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "astar_noise",
+      "title": "A star course notice",
+      "text": "A star course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "mcts",
+      "title": "MCTS",
+      "text": "Monte Carlo tree search repeats selection expansion simulation and backup.",
+      "claim": "Tree search uses simulated outcomes to update node values.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "mcts_noise",
+      "title": "MCTS course notice",
+      "text": "MCTS course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "ga",
+      "title": "Genetic algorithm",
+      "text": "A genetic algorithm evolves candidate solutions through selection crossover and mutation.",
+      "claim": "Candidate solutions change through mutation and crossover.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "ga_noise",
+      "title": "Genetic algorithm course notice",
+      "text": "Genetic algorithm course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "cnn",
+      "title": "CNN",
+      "text": "A convolutional neural network extracts local image features using convolution filters.",
+      "claim": "Convolution filters identify local patterns in images.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "cnn_noise",
+      "title": "CNN course notice",
+      "text": "CNN course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "maml",
+      "title": "MAML",
+      "text": "MAML learns an initialization that can adapt using a few gradient steps.",
+      "claim": "Meta learning finds parameters suitable for rapid adaptation.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "maml_noise",
+      "title": "MAML course notice",
+      "text": "MAML course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "prototype",
+      "title": "Prototype",
+      "text": "A class prototype is the mean feature vector of its labeled support examples.",
+      "claim": "A prototype averages support features within each class.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "prototype_noise",
+      "title": "Prototype course notice",
+      "text": "Prototype course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "calibration",
+      "title": "Calibration",
+      "text": "Feature calibration adjusts feature statistics using reference means and variances.",
+      "claim": "Reference statistics rescale feature dimensions.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "calibration_noise",
+      "title": "Calibration course notice",
+      "text": "Calibration course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "overfit",
+      "title": "Overfitting",
+      "text": "Overfitting occurs when a model fits training data but generalizes poorly to unseen examples.",
+      "claim": "A model may memorize training examples and fail on new data.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "overfit_noise",
+      "title": "Overfitting course notice",
+      "text": "Overfitting course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    },
+    {
+      "id": "contrastive",
+      "title": "Contrastive learning",
+      "text": "Contrastive learning pulls positive representations together and pushes negative representations apart.",
+      "claim": "Related examples become closer while unrelated examples become farther apart.",
+      "quality": 1,
+      "source": "Self-authored course note; concepts trace to references in report"
+    },
+    {
+      "id": "contrastive_noise",
+      "title": "Contrastive learning course notice",
+      "text": "Contrastive learning course notice: classroom timetable and room booking. This notice does not explain the technical method.",
+      "claim": "",
+      "quality": 0.2,
+      "source": "Self-authored distractor"
+    }
+  ],
+  "questions": [
+    {
+      "id": "rag_0",
+      "text": "RAG hufanya nini kabla ya kutoa jibu?",
+      "relevant": "rag",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "rag_1",
+      "text": "Urejeshaji wa nyaraka husaidiaje RAG?",
+      "relevant": "rag",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "rag_2",
+      "text": "RAG hutumia ushahidi gani?",
+      "relevant": "rag",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "rag_3",
+      "text": "RAG hupataje taarifa za kujibu?",
+      "relevant": "rag",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "rag_4",
+      "text": "Kwa nini RAG hutafuta nyaraka?",
+      "relevant": "rag",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "kg_0",
+      "text": "Grafu ya maarifa huwakilisha nini?",
+      "relevant": "kg",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "kg_1",
+      "text": "Entiti na mahusiano huhifadhiwaje?",
+      "relevant": "kg",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "kg_2",
+      "text": "Grafu hutumia nini kuunganisha entiti?",
+      "relevant": "kg",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "kg_3",
+      "text": "Maarifa huandikwaje katika grafu?",
+      "relevant": "kg",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "kg_4",
+      "text": "Mahusiano ya entiti yako wapi?",
+      "relevant": "kg",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "bfs_0",
+      "text": "BFS hutumia foleni gani?",
+      "relevant": "bfs",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "bfs_1",
+      "text": "Utafutaji wa upana hutembelea nodi vipi?",
+      "relevant": "bfs",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "bfs_2",
+      "text": "BFS hupanua nodi kwa mpangilio gani?",
+      "relevant": "bfs",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "bfs_3",
+      "text": "Foleni hutumikaje katika BFS?",
+      "relevant": "bfs",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "bfs_4",
+      "text": "Utafutaji wa upana unaendaje?",
+      "relevant": "bfs",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "astar_0",
+      "text": "A star hupanga nodi kwa nini?",
+      "relevant": "astar",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "astar_1",
+      "text": "Gharama na makadirio hutumikaje katika A star?",
+      "relevant": "astar",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "astar_2",
+      "text": "A star hutumia kipaumbele gani?",
+      "relevant": "astar",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "astar_3",
+      "text": "Makadirio h husaidiaje A star?",
+      "relevant": "astar",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "astar_4",
+      "text": "Nodi huchaguliwaje katika A star?",
+      "relevant": "astar",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "mcts_0",
+      "text": "MCTS hutumia uigaji kwa nini?",
+      "relevant": "mcts",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "mcts_1",
+      "text": "Utafutaji wa Monte Carlo husasisha nini?",
+      "relevant": "mcts",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "mcts_2",
+      "text": "MCTS huchunguza mti vipi?",
+      "relevant": "mcts",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "mcts_3",
+      "text": "Thamani za nodi hupatikanaje kwa MCTS?",
+      "relevant": "mcts",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "mcts_4",
+      "text": "Uigaji husaidiaje Monte Carlo?",
+      "relevant": "mcts",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "ga_0",
+      "text": "Algoriti ya kijeni hutumia hatua gani?",
+      "relevant": "ga",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "ga_1",
+      "text": "Mabadiliko na uteuzi husaidiaje algoriti ya kijeni?",
+      "relevant": "ga",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "ga_2",
+      "text": "Suluhisho hubadilishwaje kwa algoriti ya kijeni?",
+      "relevant": "ga",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "ga_3",
+      "text": "Uteuzi hutumikaje katika algoriti ya kijeni?",
+      "relevant": "ga",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "ga_4",
+      "text": "Kwa nini algoriti ya kijeni hutumia mabadiliko?",
+      "relevant": "ga",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "cnn_0",
+      "text": "CNN hutoa vipengele vya picha vipi?",
+      "relevant": "cnn",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "cnn_1",
+      "text": "Vichujio vya konvolusheni hufanya nini?",
+      "relevant": "cnn",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "cnn_2",
+      "text": "CNN hutumia nini kuchambua picha?",
+      "relevant": "cnn",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "cnn_3",
+      "text": "Vipengele vya picha vinapatikanaje kwa CNN?",
+      "relevant": "cnn",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "cnn_4",
+      "text": "Konvolusheni husaidiaje katika picha?",
+      "relevant": "cnn",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "maml_0",
+      "text": "MAML hujifunza nini?",
+      "relevant": "maml",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "maml_1",
+      "text": "Ujifunzaji wa meta huwezesha nini kwa MAML?",
+      "relevant": "maml",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "maml_2",
+      "text": "MAML hubadilika haraka kwa njia gani?",
+      "relevant": "maml",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "maml_3",
+      "text": "Hatua chache za gradient husaidiaje MAML?",
+      "relevant": "maml",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "maml_4",
+      "text": "Vigezo vya awali vya MAML vina faida gani?",
+      "relevant": "maml",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "prototype_0",
+      "text": "Mfano wakilishi wa darasa huhesabiwaje?",
+      "relevant": "prototype",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "prototype_1",
+      "text": "Wastani wa vipengele vya usaidizi ni nini?",
+      "relevant": "prototype",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "prototype_2",
+      "text": "Mfano wakilishi hutumia sampuli zipi?",
+      "relevant": "prototype",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "prototype_3",
+      "text": "Sampuli zenye lebo huunda nini kwa darasa?",
+      "relevant": "prototype",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "prototype_4",
+      "text": "Vipengele vya usaidizi vinawakilisha darasa vipi?",
+      "relevant": "prototype",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "calibration_0",
+      "text": "Urekebishaji wa vipengele hutumia nini?",
+      "relevant": "calibration",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "calibration_1",
+      "text": "Wastani na variansi husaidiaje urekebishaji?",
+      "relevant": "calibration",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "calibration_2",
+      "text": "Takwimu rejea hubadilisha nini?",
+      "relevant": "calibration",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "calibration_3",
+      "text": "Urekebishaji hubadilisha vipengele vipi?",
+      "relevant": "calibration",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "calibration_4",
+      "text": "Kwa nini kutumia takwimu rejea za vipengele?",
+      "relevant": "calibration",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "overfit_0",
+      "text": "Kufundishwa kupita kiasi ni nini?",
+      "relevant": "overfit",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "overfit_1",
+      "text": "Kwa nini modeli hushindwa kwa data mpya?",
+      "relevant": "overfit",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "overfit_2",
+      "text": "Modeli ikikariri mafunzo hutokea nini?",
+      "relevant": "overfit",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "overfit_3",
+      "text": "Data mpya hupima tatizo gani la kukariri?",
+      "relevant": "overfit",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "overfit_4",
+      "text": "Kukariri mifano ya mafunzo kuna tatizo gani?",
+      "relevant": "overfit",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "contrastive_0",
+      "text": "Ujifunzaji wa kulinganisha hufanya nini?",
+      "relevant": "contrastive",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "contrastive_1",
+      "text": "Sampuli chanya na hasi hubadilishwaje?",
+      "relevant": "contrastive",
+      "split": "train",
+      "answerable": true
+    },
+    {
+      "id": "contrastive_2",
+      "text": "Uwakilishi unaohusiana huwekwa wapi?",
+      "relevant": "contrastive",
+      "split": "validation",
+      "answerable": true
+    },
+    {
+      "id": "contrastive_3",
+      "text": "Kwa nini kutenganisha sampuli hasi?",
+      "relevant": "contrastive",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "contrastive_4",
+      "text": "Ujifunzaji hutumiaje jozi chanya na hasi?",
+      "relevant": "contrastive",
+      "split": "test",
+      "answerable": true
+    },
+    {
+      "id": "unknown_0",
+      "text": "Hali ya hewa kesho itakuwaje?",
+      "relevant": null,
+      "split": "validation",
+      "answerable": false
+    },
+    {
+      "id": "unknown_1",
+      "text": "Mji mkuu wa Kenya ni upi?",
+      "relevant": null,
+      "split": "validation",
+      "answerable": false
+    },
+    {
+      "id": "unknown_2",
+      "text": "Bei ya simu hii ni kiasi gani?",
+      "relevant": null,
+      "split": "test",
+      "answerable": false
+    },
+    {
+      "id": "unknown_3",
+      "text": "Dawa gani hutibu maumivu?",
+      "relevant": null,
+      "split": "test",
+      "answerable": false
+    }
+  ]
+}

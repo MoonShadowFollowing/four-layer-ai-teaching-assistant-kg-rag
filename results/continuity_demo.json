@@ -1,0 +1,455 @@
+{
+  "previous": {
+    "student": {
+      "target": "agent",
+      "score": 42,
+      "attendance": 62,
+      "assignment": 50,
+      "study_hours": 2,
+      "prerequisite_ratio": 0.35
+    },
+    "deterministic": {
+      "risk_level": "high",
+      "risk_score": 0.88,
+      "matched_rules": [
+        "D1",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D10",
+        "T-agent-H",
+        "T-agent-M"
+      ],
+      "checks": 11,
+      "trace": [
+        "检查规则 D1: 前置知识掌握率低于 50%，结论为 high",
+        "检查规则 D3: 测验成绩低于 50 分，结论为 high",
+        "检查规则 D4: 成绩与作业完成率同时低于 60，结论为 high",
+        "检查规则 D5: 出勤率低于 70%，结论为 high",
+        "检查规则 D6: 作业完成率低于 60%，结论为 medium",
+        "检查规则 D7: 每周学习时间少于 3 小时，结论为 medium",
+        "检查规则 D10: 高难目标下成绩低于 70，结论为 medium",
+        "检查规则 T-agent-H: 目标为大模型智能体 Agent且成绩低于难度阈值，结论为 high",
+        "检查规则 T-agent-M: 目标为大模型智能体 Agent且前置掌握率低于 70%，结论为 medium"
+      ]
+    },
+    "bayesian": {
+      "risk_score": 0.9921304386419311,
+      "risk_level": "high",
+      "evidence": {
+        "score_low": true,
+        "attendance_low": true,
+        "assignment_low": true,
+        "study_low": true,
+        "prerequisite_gap": true
+      },
+      "trace": [
+        "先验 P(HighRisk)=0.350",
+        "证据 score_low=1，似然分别为 0.78 与 0.22",
+        "证据 attendance_low=1，似然分别为 0.62 与 0.18",
+        "证据 assignment_low=1，似然分别为 0.70 与 0.20",
+        "证据 study_low=1，似然分别为 0.58 与 0.30",
+        "证据 prerequisite_gap=1，似然分别为 0.68 与 0.24",
+        "归一化后 P(HighRisk|e)=0.992"
+      ]
+    },
+    "fuzzy": {
+      "risk_score": 0.7123481701285855,
+      "risk_level": "high",
+      "memberships": {
+        "score_low": 1.0,
+        "score_mid": 0.0,
+        "score_high": 0.0,
+        "attendance_low": 1.0,
+        "attendance_high": 0.0,
+        "assignment_low": 1.0,
+        "assignment_high": 0.0,
+        "study_low": 1.0,
+        "study_high": 0.0,
+        "prereq_low": 1.0,
+        "prereq_high": 0.0
+      },
+      "activations": {
+        "high": 1.0,
+        "medium": 1.0,
+        "low": 0.0
+      },
+      "trace": [
+        "高风险激活度=1.000",
+        "中风险激活度=1.000",
+        "低风险激活度=0.000",
+        "重心法得到风险分数=0.712"
+      ]
+    },
+    "hybrid": {
+      "risk_score": 0.8717805569338739,
+      "risk_level": "high",
+      "raw_score": 0.8717805569338739,
+      "prerequisite_gate": true
+    },
+    "path": {
+      "next_unit": "transformer",
+      "next_name": "Transformer",
+      "missing": [
+        "transformer",
+        "pretrain",
+        "llm",
+        "rag"
+      ],
+      "action": "先补齐 Transformer，再继续 大模型智能体 Agent"
+    },
+    "trace": [
+      "规则风险=0.880，权重 0.20",
+      "贝叶斯风险=0.992，权重 0.45",
+      "模糊风险=0.712，权重 0.35",
+      "加权风险=0.872",
+      "最终等级=high，建议=先补齐 Transformer，再继续 大模型智能体 Agent"
+    ]
+  },
+  "dependency_path": [
+    {
+      "nodes": [
+        "transformer",
+        "pretrain",
+        "llm",
+        "agent"
+      ],
+      "relations": [
+        "后续课程",
+        "后续课程",
+        "后续课程"
+      ],
+      "search": {
+        "path": [
+          [
+            "transformer",
+            "pretrain",
+            "llm",
+            "agent"
+          ],
+          [
+            "后续课程",
+            "后续课程",
+            "后续课程"
+          ]
+        ],
+        "expanded": 7,
+        "generated": 8,
+        "redundancy": 0.14285714285714285,
+        "steps": 3,
+        "trace": [
+          {
+            "nodes": [
+              "transformer"
+            ],
+            "relations": [],
+            "candidates": [
+              {
+                "nodes": [
+                  "transformer",
+                  "attention"
+                ],
+                "relations": [
+                  "前置知识"
+                ],
+                "pruned": true
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "build"
+                ],
+                "relations": [
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain"
+                ],
+                "relations": [
+                  "后续课程"
+                ],
+                "pruned": false
+              }
+            ]
+          },
+          {
+            "nodes": [
+              "transformer",
+              "build"
+            ],
+            "relations": [
+              "后续课程"
+            ],
+            "candidates": [
+              {
+                "nodes": [
+                  "transformer",
+                  "build",
+                  "training"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "build",
+                  "pretrain"
+                ],
+                "relations": [
+                  "后续课程",
+                  "相关课程"
+                ],
+                "pruned": true
+              }
+            ]
+          },
+          {
+            "nodes": [
+              "transformer",
+              "pretrain"
+            ],
+            "relations": [
+              "后续课程"
+            ],
+            "candidates": [
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "llm"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "training"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "build"
+                ],
+                "relations": [
+                  "后续课程",
+                  "相关课程"
+                ],
+                "pruned": true
+              }
+            ]
+          },
+          {
+            "nodes": [
+              "transformer",
+              "build",
+              "training"
+            ],
+            "relations": [
+              "后续课程",
+              "后续课程"
+            ],
+            "candidates": [
+              {
+                "nodes": [
+                  "transformer",
+                  "build",
+                  "training",
+                  "pretrain"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "前置知识"
+                ],
+                "pruned": true
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "build",
+                  "training",
+                  "llm"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "相关课程"
+                ],
+                "pruned": true
+              }
+            ]
+          },
+          {
+            "nodes": [
+              "transformer",
+              "pretrain",
+              "llm"
+            ],
+            "relations": [
+              "后续课程",
+              "后续课程"
+            ],
+            "candidates": [
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "llm",
+                  "agent"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "llm",
+                  "rag"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "llm",
+                  "rl"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "后续课程"
+                ],
+                "pruned": false
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "llm",
+                  "training"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "相关课程"
+                ],
+                "pruned": true
+              }
+            ]
+          },
+          {
+            "nodes": [
+              "transformer",
+              "pretrain",
+              "training"
+            ],
+            "relations": [
+              "后续课程",
+              "后续课程"
+            ],
+            "candidates": [
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "training",
+                  "build"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "前置知识"
+                ],
+                "pruned": true
+              },
+              {
+                "nodes": [
+                  "transformer",
+                  "pretrain",
+                  "training",
+                  "llm"
+                ],
+                "relations": [
+                  "后续课程",
+                  "后续课程",
+                  "相关课程"
+                ],
+                "pruned": true
+              }
+            ]
+          },
+          {
+            "nodes": [
+              "transformer",
+              "pretrain",
+              "llm",
+              "agent"
+            ],
+            "relations": [
+              "后续课程",
+              "后续课程",
+              "后续课程"
+            ],
+            "candidates": []
+          }
+        ],
+        "ms": 0.07139984518289566,
+        "node_names": [
+          "Transformer",
+          "预训练模型",
+          "大语言模型",
+          "大模型智能体 Agent"
+        ]
+      }
+    }
+  ],
+  "learning_schedule": [
+    "transformer",
+    "pretrain",
+    "llm",
+    "rag",
+    "agent"
+  ],
+  "schedule_names": [
+    "Transformer",
+    "预训练模型",
+    "大语言模型",
+    "检索增强生成 RAG",
+    "大模型智能体 Agent"
+  ],
+  "mastery_assumption": "沿用上一版：按前置比例估算已掌握的拓扑前缀，不代表逐知识点测评",
+  "scope": "搜索链解释一条依赖；完整学习清单保留全部未掌握的前置课程，避免遗漏多前置要求"
+}

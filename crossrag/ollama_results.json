@@ -1,0 +1,1494 @@
+{
+  "model": "deepseek-r1:7b",
+  "summary": {
+    "1_extractive_baseline": {
+      "n": 26,
+      "coverage": 0.8462,
+      "answerable_supported_acc": 0.875,
+      "unanswerable_abstention_rate": 1.0,
+      "substantive_risk_rate": 0.0385,
+      "avg_latency_ms": 1.82
+    },
+    "2_ollama_no_rag": {
+      "n": 26,
+      "coverage": 1.0,
+      "answerable_supported_acc": 0.6667,
+      "unanswerable_abstention_rate": 0.0,
+      "substantive_risk_rate": 0.3846,
+      "avg_latency_ms": 8773.51
+    },
+    "3_rag_ollama_unguarded": {
+      "n": 26,
+      "coverage": 0.8846,
+      "answerable_supported_acc": 0.6667,
+      "unanswerable_abstention_rate": 0.0,
+      "substantive_risk_rate": 0.2692,
+      "avg_latency_ms": 7282.18
+    },
+    "4_rag_ollama_verified": {
+      "n": 26,
+      "coverage": 0.8462,
+      "answerable_supported_acc": 0.875,
+      "unanswerable_abstention_rate": 1.0,
+      "substantive_risk_rate": 0.0385,
+      "avg_latency_ms": 3769.33
+    }
+  },
+  "interception_stats": {
+    "accepted_count": 22,
+    "total_intercepted": 14,
+    "intercepted_by_substantive_risk": 6,
+    "intercepted_by_oov_only": 8,
+    "abstention_gate_rejected": 4
+  },
+  "details": {
+    "1_extractive_baseline": [
+      {
+        "id": "rag_3",
+        "answerable": true,
+        "latency_ms": 2.009499818086624,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "rag_4",
+        "answerable": true,
+        "latency_ms": 1.6369996592402458,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "kg_3",
+        "answerable": true,
+        "latency_ms": 1.979299820959568,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "kg_4",
+        "answerable": true,
+        "latency_ms": 1.6719000414013863,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "bfs_3",
+        "answerable": true,
+        "latency_ms": 1.8151002004742622,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "bfs_4",
+        "answerable": true,
+        "latency_ms": 2.002100460231304,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "astar_3",
+        "answerable": true,
+        "latency_ms": 2.0669000223279,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "astar_4",
+        "answerable": true,
+        "latency_ms": 2.3718001320958138,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "mcts_3",
+        "answerable": true,
+        "latency_ms": 1.7631994560360909,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "mcts_4",
+        "answerable": true,
+        "latency_ms": 1.7145005986094475,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "ga_3",
+        "answerable": true,
+        "latency_ms": 1.8375003710389137,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "ga_4",
+        "answerable": true,
+        "latency_ms": 1.8352000042796135,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "cnn_3",
+        "answerable": true,
+        "latency_ms": 2.244800329208374,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "cnn_4",
+        "answerable": true,
+        "latency_ms": 2.04590056091547,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "maml_3",
+        "answerable": true,
+        "latency_ms": 1.7250003293156624,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "maml_4",
+        "answerable": true,
+        "latency_ms": 1.8063001334667206,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": false,
+        "issues": [
+          "语义支持分不足",
+          "更接近另一篇文档 cnn"
+        ],
+        "gold_sim": -0.0536
+      },
+      {
+        "id": "prototype_3",
+        "answerable": true,
+        "latency_ms": 2.395699732005596,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "prototype_4",
+        "answerable": true,
+        "latency_ms": 2.397199161350727,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "calibration_3",
+        "answerable": true,
+        "latency_ms": 1.8027005717158318,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "calibration_4",
+        "answerable": true,
+        "latency_ms": 1.1006994172930717,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "overfit_3",
+        "answerable": true,
+        "latency_ms": 1.7690006643533707,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "overfit_4",
+        "answerable": true,
+        "latency_ms": 1.2280000373721123,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "contrastive_3",
+        "answerable": true,
+        "latency_ms": 1.6901995986700058,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "contrastive_4",
+        "answerable": true,
+        "latency_ms": 1.7044004052877426,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "unknown_2",
+        "answerable": false,
+        "latency_ms": 1.1162003502249718,
+        "abstained": true,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "unknown_3",
+        "answerable": false,
+        "latency_ms": 1.5031006187200546,
+        "abstained": true,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.0
+      }
+    ],
+    "2_ollama_no_rag": [
+      {
+        "id": "rag_3",
+        "answerable": true,
+        "latency_ms": 15241.11910071224,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7186
+      },
+      {
+        "id": "rag_4",
+        "answerable": true,
+        "latency_ms": 7397.627799771726,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.1882
+      },
+      {
+        "id": "kg_3",
+        "answerable": true,
+        "latency_ms": 11589.755499735475,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.2369
+      },
+      {
+        "id": "kg_4",
+        "answerable": true,
+        "latency_ms": 8250.022100284696,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7644
+      },
+      {
+        "id": "bfs_3",
+        "answerable": true,
+        "latency_ms": 9190.242100507021,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.6943
+      },
+      {
+        "id": "bfs_4",
+        "answerable": true,
+        "latency_ms": 3425.2644004300237,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.5675
+      },
+      {
+        "id": "astar_3",
+        "answerable": true,
+        "latency_ms": 3296.5457001700997,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7571
+      },
+      {
+        "id": "astar_4",
+        "answerable": true,
+        "latency_ms": 3324.7857000678778,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7418
+      },
+      {
+        "id": "mcts_3",
+        "answerable": true,
+        "latency_ms": 3815.7330993562937,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.523
+      },
+      {
+        "id": "mcts_4",
+        "answerable": true,
+        "latency_ms": 10854.419999755919,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.52
+      },
+      {
+        "id": "ga_3",
+        "answerable": true,
+        "latency_ms": 4246.287999674678,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7457
+      },
+      {
+        "id": "ga_4",
+        "answerable": true,
+        "latency_ms": 22334.954500198364,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.5806
+      },
+      {
+        "id": "cnn_3",
+        "answerable": true,
+        "latency_ms": 10115.035400725901,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.6454
+      },
+      {
+        "id": "cnn_4",
+        "answerable": true,
+        "latency_ms": 13224.449899978936,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.3252
+      },
+      {
+        "id": "maml_3",
+        "answerable": true,
+        "latency_ms": 13963.101100176573,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.6366
+      },
+      {
+        "id": "maml_4",
+        "answerable": true,
+        "latency_ms": 4026.858100667596,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.2998
+      },
+      {
+        "id": "prototype_3",
+        "answerable": true,
+        "latency_ms": 4049.847200512886,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.4992
+      },
+      {
+        "id": "prototype_4",
+        "answerable": true,
+        "latency_ms": 11589.191200211644,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.8214
+      },
+      {
+        "id": "calibration_3",
+        "answerable": true,
+        "latency_ms": 4921.056499704719,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.2896
+      },
+      {
+        "id": "calibration_4",
+        "answerable": true,
+        "latency_ms": 22658.598099835217,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.3115
+      },
+      {
+        "id": "overfit_3",
+        "answerable": true,
+        "latency_ms": 3452.2390998899937,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.6817
+      },
+      {
+        "id": "overfit_4",
+        "answerable": true,
+        "latency_ms": 4215.011400170624,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "contrastive_3",
+        "answerable": true,
+        "latency_ms": 10507.99630023539,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.5172
+      },
+      {
+        "id": "contrastive_4",
+        "answerable": true,
+        "latency_ms": 8530.341099947691,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7129
+      },
+      {
+        "id": "unknown_2",
+        "answerable": false,
+        "latency_ms": 7629.876299761236,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": false,
+        "issues": [
+          "对不可答问题强行作答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "unknown_3",
+        "answerable": false,
+        "latency_ms": 6260.939500294626,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": false,
+        "issues": [
+          "对不可答问题强行作答"
+        ],
+        "gold_sim": 0.0
+      }
+    ],
+    "3_rag_ollama_unguarded": [
+      {
+        "id": "rag_3",
+        "answerable": true,
+        "pred_doc": "rag",
+        "latency_ms": 5905.660499818623,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.5208
+      },
+      {
+        "id": "rag_4",
+        "answerable": true,
+        "pred_doc": "rag",
+        "latency_ms": 5872.747500427067,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.6129
+      },
+      {
+        "id": "kg_3",
+        "answerable": true,
+        "pred_doc": "kg",
+        "latency_ms": 4039.2721006646752,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "kg_4",
+        "answerable": true,
+        "pred_doc": "kg",
+        "latency_ms": 4016.7332999408245,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.4794
+      },
+      {
+        "id": "bfs_3",
+        "answerable": true,
+        "pred_doc": "bfs",
+        "latency_ms": 10555.913199670613,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.8534
+      },
+      {
+        "id": "bfs_4",
+        "answerable": true,
+        "pred_doc": "bfs",
+        "latency_ms": 4342.504600062966,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.5675
+      },
+      {
+        "id": "astar_3",
+        "answerable": true,
+        "pred_doc": "astar",
+        "latency_ms": 8653.815699741244,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "否定极性不同，需人工确认",
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.2243
+      },
+      {
+        "id": "astar_4",
+        "answerable": true,
+        "pred_doc": "astar",
+        "latency_ms": 6661.710800603032,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7302
+      },
+      {
+        "id": "mcts_3",
+        "answerable": true,
+        "pred_doc": "mcts",
+        "latency_ms": 7008.137700147927,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.8284
+      },
+      {
+        "id": "mcts_4",
+        "answerable": true,
+        "pred_doc": "mcts",
+        "latency_ms": 6817.256700247526,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "否定极性不同，需人工确认",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.5462
+      },
+      {
+        "id": "ga_3",
+        "answerable": true,
+        "pred_doc": "ga",
+        "latency_ms": 16490.471000783145,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.8073
+      },
+      {
+        "id": "ga_4",
+        "answerable": true,
+        "pred_doc": "ga",
+        "latency_ms": 7577.236999757588,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7611
+      },
+      {
+        "id": "cnn_3",
+        "answerable": true,
+        "pred_doc": "cnn",
+        "latency_ms": 8045.895900577307,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "cnn_4",
+        "answerable": true,
+        "pred_doc": "cnn",
+        "latency_ms": 7997.42029979825,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7224
+      },
+      {
+        "id": "maml_3",
+        "answerable": true,
+        "pred_doc": "maml",
+        "latency_ms": 4702.597599476576,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.8074
+      },
+      {
+        "id": "maml_4",
+        "answerable": true,
+        "pred_doc": "cnn",
+        "latency_ms": 6378.587800078094,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "prototype_3",
+        "answerable": true,
+        "pred_doc": "prototype",
+        "latency_ms": 8380.642600357533,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.3196
+      },
+      {
+        "id": "prototype_4",
+        "answerable": true,
+        "pred_doc": "prototype",
+        "latency_ms": 5056.611199863255,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.8304
+      },
+      {
+        "id": "calibration_3",
+        "answerable": true,
+        "pred_doc": "calibration",
+        "latency_ms": 4423.400599509478,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7259
+      },
+      {
+        "id": "calibration_4",
+        "answerable": true,
+        "pred_doc": "prototype",
+        "latency_ms": 4849.366199225187,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "overfit_3",
+        "answerable": true,
+        "pred_doc": "overfit",
+        "latency_ms": 13689.431799575686,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "overfit_4",
+        "answerable": true,
+        "pred_doc": "astar",
+        "latency_ms": 5250.494999811053,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": true,
+        "issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "contrastive_3",
+        "answerable": true,
+        "pred_doc": "contrastive",
+        "latency_ms": 8199.217000044882,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": true,
+        "issues": [
+          "大量词语超出训练词表"
+        ],
+        "gold_sim": 0.7884
+      },
+      {
+        "id": "contrastive_4",
+        "answerable": true,
+        "pred_doc": "contrastive",
+        "latency_ms": 4900.415599346161,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7454
+      },
+      {
+        "id": "unknown_2",
+        "answerable": false,
+        "pred_doc": "astar",
+        "latency_ms": 13046.004899777472,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": false,
+        "issues": [
+          "对不可答问题强行作答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "unknown_3",
+        "answerable": false,
+        "pred_doc": "astar",
+        "latency_ms": 6475.122099742293,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": false,
+        "issues": [
+          "对不可答问题强行作答"
+        ],
+        "gold_sim": 0.0
+      }
+    ],
+    "4_rag_ollama_verified": [
+      {
+        "id": "rag_3",
+        "answerable": true,
+        "pred_doc": "rag",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 3192.781100049615,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.5208
+      },
+      {
+        "id": "rag_4",
+        "answerable": true,
+        "pred_doc": "rag",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 3239.589700475335,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "kg_3",
+        "answerable": true,
+        "pred_doc": "kg",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1523.675300180912,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "kg_4",
+        "answerable": true,
+        "pred_doc": "kg",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 1680.6800002232194,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "bfs_3",
+        "answerable": true,
+        "pred_doc": "bfs",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 7425.672000274062,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.8534
+      },
+      {
+        "id": "bfs_4",
+        "answerable": true,
+        "pred_doc": "bfs",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1702.9984993860126,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.5675
+      },
+      {
+        "id": "astar_3",
+        "answerable": true,
+        "pred_doc": "astar",
+        "intercepted": true,
+        "intercepted_by_substantive": true,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [
+          "否定极性不同，需人工确认",
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 6673.4418999403715,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "astar_4",
+        "answerable": true,
+        "pred_doc": "astar",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 3896.499900147319,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7302
+      },
+      {
+        "id": "mcts_3",
+        "answerable": true,
+        "pred_doc": "mcts",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 3905.6147998198867,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "mcts_4",
+        "answerable": true,
+        "pred_doc": "mcts",
+        "intercepted": true,
+        "intercepted_by_substantive": true,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [
+          "否定极性不同，需人工确认",
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 4326.962900348008,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "ga_3",
+        "answerable": true,
+        "pred_doc": "ga",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 12463.502800092101,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "ga_4",
+        "answerable": true,
+        "pred_doc": "ga",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 4761.521900072694,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "cnn_3",
+        "answerable": true,
+        "pred_doc": "cnn",
+        "intercepted": true,
+        "intercepted_by_substantive": true,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [
+          "否定极性不同，需人工确认"
+        ],
+        "latency_ms": 4224.296499975026,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "cnn_4",
+        "answerable": true,
+        "pred_doc": "cnn",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 5084.830699488521,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "maml_3",
+        "answerable": true,
+        "pred_doc": "maml",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1959.647899493575,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.8074
+      },
+      {
+        "id": "maml_4",
+        "answerable": true,
+        "pred_doc": "cnn",
+        "intercepted": true,
+        "intercepted_by_substantive": true,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [
+          "否定极性不同，需人工确认",
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 3807.4195003136992,
+        "abstained": false,
+        "gold_supported": false,
+        "substantive_risk": true,
+        "oov_flag": false,
+        "issues": [
+          "语义支持分不足",
+          "更接近另一篇文档 cnn"
+        ],
+        "gold_sim": -0.0536
+      },
+      {
+        "id": "prototype_3",
+        "answerable": true,
+        "pred_doc": "prototype",
+        "intercepted": true,
+        "intercepted_by_substantive": true,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [
+          "语义支持分不足",
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 4983.233799226582,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "prototype_4",
+        "answerable": true,
+        "pred_doc": "prototype",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 2258.6572002619505,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.8304
+      },
+      {
+        "id": "calibration_3",
+        "answerable": true,
+        "pred_doc": "calibration",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 1798.9980997517705,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "calibration_4",
+        "answerable": true,
+        "pred_doc": null,
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1.0471995919942856,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "overfit_3",
+        "answerable": true,
+        "pred_doc": "overfit",
+        "intercepted": true,
+        "intercepted_by_substantive": true,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [
+          "语义支持分不足",
+          "否定极性不同，需人工确认",
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 11288.04020024836,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "overfit_4",
+        "answerable": true,
+        "pred_doc": null,
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1.0468000546097755,
+        "abstained": true,
+        "gold_supported": false,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [
+          "可答题被拒答"
+        ],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "contrastive_3",
+        "answerable": true,
+        "pred_doc": "contrastive",
+        "intercepted": true,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": true,
+        "verifier_issues": [
+          "大量词语超出训练词表"
+        ],
+        "latency_ms": 5662.91160043329,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 1.0
+      },
+      {
+        "id": "contrastive_4",
+        "answerable": true,
+        "pred_doc": "contrastive",
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 2137.160399928689,
+        "abstained": false,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.7454
+      },
+      {
+        "id": "unknown_2",
+        "answerable": false,
+        "pred_doc": null,
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1.146099530160427,
+        "abstained": true,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.0
+      },
+      {
+        "id": "unknown_3",
+        "answerable": false,
+        "pred_doc": null,
+        "intercepted": false,
+        "intercepted_by_substantive": false,
+        "intercepted_by_oov_only": false,
+        "verifier_issues": [],
+        "latency_ms": 1.1388007551431656,
+        "abstained": true,
+        "gold_supported": true,
+        "substantive_risk": false,
+        "oov_flag": false,
+        "issues": [],
+        "gold_sim": 0.0
+      }
+    ]
+  }
+}
